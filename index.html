@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Talento — eng yaxshi vakansiyalar va yetakchi kompaniyalar platformasi">
+  <meta name="theme-color" content="#6558df">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Talento — Orzuingizdagi ishni toping">
+  <meta property="og:description" content="Eng yaxshi vakansiyalarni toping, yetakchi kompaniyalarga ariza topshiring.">
+  <meta property="og:locale" content="uz_UZ">
+  <title>Talento — Ish qidiruv platformasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Tungi galaktika: chiroqlar, yulduzlar va quyosh atrofida 8 planeta -->
+  <div class="galaxy-cosmos" aria-hidden="true">
+    <div class="galaxy-nebula nebula-one"></div>
+    <div class="galaxy-nebula nebula-two"></div>
+    <div class="star-field stars-a"></div>
+    <div class="star-field stars-b"></div>
+    <div class="solar-system">
+      <div class="sun"></div>
+      <div class="orbit orbit-1"><span class="planet planet-1"></span></div>
+      <div class="orbit orbit-2"><span class="planet planet-2"></span></div>
+      <div class="orbit orbit-3"><span class="planet planet-3"></span></div>
+      <div class="orbit orbit-4"><span class="planet planet-4"></span></div>
+      <div class="orbit orbit-5"><span class="planet planet-5"></span></div>
+      <div class="orbit orbit-6"><span class="planet planet-6"></span></div>
+      <div class="orbit orbit-7"><span class="planet planet-7"></span></div>
+      <div class="orbit orbit-8"><span class="planet planet-8"></span></div>
+    </div>
+  </div>
+  <header class="header">
+    <div class="container navbar">
+      <a class="logo" href="#" aria-label="Talento bosh sahifa">
+        <span class="logo-mark">T</span>
+        <span>Talento</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Menyuni ochish" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" aria-label="Asosiy navigatsiya">
+        <a class="active" href="#home">Bosh sahifa</a>
+        <a href="#jobs">Vakansiyalar</a>
+        <a href="#companies">Kompaniyalar</a>
+        <a href="#contact">Bog'lanish</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-ghost" type="button">Kirish</button>
+        <button class="btn btn-primary post-job-btn" type="button"><i data-lucide="briefcase-business"></i><span>Ish qo'yish</span></button>
+        <button class="account-button" id="accountButton" type="button" aria-label="Profil va chat"><i data-lucide="message-circle"></i><span>Hisob / Chat</span><b>2</b></button>
+      </div>
+
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Tungi rejimga o'tish" title="Rejimni almashtirish">
+        <span class="theme-icon sun">☀</span>
+        <span class="theme-icon moon">☾</span>
+        <span class="theme-thumb"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-decoration hero-decoration-one"></div>
+      <div class="hero-decoration hero-decoration-two"></div>
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="eyebrow">5,000+ faol vakansiya</p>
+          <h1>Orzuingizdagi <span>ishni toping</span></h1>
+          <p class="hero-description">O'zingizga mos imkoniyatlarni kashf eting va orzularingizdagi karyerani boshlang.</p>
+
+          <form class="search-panel" id="searchForm">
+            <div class="search-field">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <label>
+                <span>Lavozim yoki kalit so'z</span>
+                <input id="keywordInput" type="search" placeholder="Masalan: Dizayner">
+              </label>
+            </div>
+            <div class="search-field location-field">
+              <span class="search-icon" aria-hidden="true">⌖</span>
+              <label>
+                <span>Joylashuv</span>
+                <input id="locationInput" type="search" placeholder="Masalan: Toshkent">
+              </label>
+            </div>
+            <button class="btn search-button" type="submit">Qidirish</button>
+          </form>
+
+          <div class="popular-searches">
+            <span>Omma qidirgan:</span>
+            <button type="button" data-search="Frontend">Frontend</button>
+            <button type="button" data-search="Dizayn">Dizayn</button>
+            <button type="button" data-search="Marketing">Marketing</button>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Ish vakansiyalari interfeysi">
+          <div class="hero-glow"></div>
+          <div class="career-panel">
+            <div class="panel-topbar">
+              <div class="panel-brand"><span>T</span> Talento</div>
+              <div class="panel-avatar">AK</div>
+            </div>
+            <div class="panel-heading">
+              <div><small>Tavsiya etilganlar</small><strong>Sizga mos ishlar</strong></div>
+              <span>6 ta yangi</span>
+            </div>
+            <div class="match-card featured">
+              <div class="match-logo">U</div>
+              <div class="match-info"><small>UZINFOCOM</small><strong>Senior Frontend Developer</strong><div><span>⌖ Toshkent</span><span>◷ Full-time</span></div></div>
+              <b>$1.8K</b>
+            </div>
+            <div class="match-card">
+              <div class="match-logo click-logo">C</div>
+              <div class="match-info"><small>Click</small><strong>Product Designer</strong><div><span>⌖ Toshkent</span><span>◷ Remote</span></div></div>
+              <b>$1.5K</b>
+            </div>
+            <div class="match-card">
+              <div class="match-logo edu-logo">E</div>
+              <div class="match-info"><small>Express 24</small><strong>Marketing Lead</strong><div><span>⌖ Namangan</span><span>◷ Full-time</span></div></div>
+              <b>$1.2K</b>
+            </div>
+          </div>
+          <div class="floating-card company-card">
+            <div class="mini-logo">U</div>
+            <div><strong>92% moslik</strong><small>Vazifalaringizga ko'ra</small></div>
+          </div>
+          <div class="floating-card success-card">
+            <span class="success-icon">✓</span>
+            <div><strong>Ariza qabul qilindi</strong><small>Javob: 2 ish kuni</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="Platforma statistikasi">
+      <div class="container stats-grid">
+        <div class="stat-item"><strong>5K<span>+</span></strong><small>Faol vakansiya</small></div>
+        <div class="stat-item"><strong>1.2K<span>+</span></strong><small>Ish beruvchi kompaniya</small></div>
+        <div class="stat-item"><strong>18K<span>+</span></strong><small>Muvaffaqiyatli ishga joylashuv</small></div>
+        <div class="stat-item"><strong>98<span>%</span></strong><small>Foydalanuvchi mamnuniyati</small></div>
+      </div>
+    </section>
+
+    <section class="categories section reveal" id="companies">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Mashhur yo'nalishlar</p>
+            <h2>O'zingizga mos kategoriyani tanlang</h2>
+          </div>
+          <a class="view-all" href="#jobs">Barchasini ko'rish <span>→</span></a>
+        </div>
+
+        <div class="category-grid">
+          <button class="category-card" type="button" data-category="IT"><span class="category-icon">⌘</span><strong>IT va Dasturlash</strong><small>1,240 ta ish o'rni</small></button>
+          <button class="category-card" type="button" data-category="Dizayn"><span class="category-icon">◈</span><strong>Dizayn</strong><small>560 ta ish o'rni</small></button>
+          <button class="category-card" type="button" data-category="Marketing"><span class="category-icon">◎</span><strong>Marketing</strong><small>735 ta ish o'rni</small></button>
+          <button class="category-card" type="button" data-category="Moliya"><span class="category-icon">₸</span><strong>Moliya</strong><small>420 ta ish o'rni</small></button>
+          <button class="category-card" type="button" data-category="Sotuv"><span class="category-icon">▤</span><strong>Sotuv</strong><small>890 ta ish o'rni</small></button>
+          <button class="category-card" type="button" data-category="Ta'lim"><span class="category-icon">◇</span><strong>Ta'lim</strong><small>310 ta ish o'rni</small></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="jobs section reveal" id="jobs">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Yangi imkoniyatlar</p>
+            <h2>So'nggi vakansiyalar</h2>
+          </div>
+        </div>
+
+        <div class="job-grid" id="jobGrid">
+          <article class="job-card" data-keywords="Frontend dasturchi IT Toshkent" data-location="Toshkent">
+            <div class="job-card-top"><div class="company-logo blue">U</div><button class="bookmark" type="button" aria-label="Saqlash">♡</button></div>
+            <p class="company-name">UZINFOCOM</p>
+            <h3>Frontend dasturchi</h3>
+            <div class="job-meta"><span>⌖ Toshkent</span><span class="remote-tag">Remote</span></div>
+            <div class="job-footer"><strong class="salary-badge">$800–1,500</strong><button class="apply-btn" type="button" data-job="Frontend dasturchi">Ariza topshirish</button></div>
+          </article>
+
+          <article class="job-card" data-keywords="UI/UX Dizayner Dizayn Toshkent" data-location="Toshkent">
+            <div class="job-card-top"><div class="company-logo purple">C</div><button class="bookmark" type="button" aria-label="Saqlash">♡</button></div>
+            <p class="company-name">Click</p>
+            <h3>UI/UX Dizayner</h3>
+            <div class="job-meta"><span>⌖ Toshkent</span><span class="remote-tag">Hybrid</span></div>
+            <div class="job-footer"><strong class="salary-badge">$900–1,700</strong><button class="apply-btn" type="button" data-job="UI/UX Dizayner">Apply Now</button></div>
+          </article>
+
+          <article class="job-card" data-keywords="Marketing mutaxassisi Marketing Samarqand" data-location="Samarqand">
+            <div class="job-card-top"><div class="company-logo orange">O</div><button class="bookmark" type="button" aria-label="Saqlash">♡</button></div>
+            <p class="company-name">OQ</p>
+            <h3>Marketing mutaxassisi</h3>
+            <div class="job-meta"><span>⌖ Samarqand</span><span class="remote-tag">Full-time</span></div>
+            <div class="job-footer"><strong class="salary-badge">$600–1,000</strong><button class="apply-btn" type="button" data-job="Marketing mutaxassisi">Apply Now</button></div>
+          </article>
+
+          <article class="job-card" data-keywords="Moliya tahlilchisi Moliya Buxoro" data-location="Buxoro">
+            <div class="job-card-top"><div class="company-logo green">M</div><button class="bookmark" type="button" aria-label="Saqlash">♡</button></div>
+            <p class="company-name">Mikrobank</p>
+            <h3>Moliya tahlilchisi</h3>
+            <div class="job-meta"><span>⌖ Buxoro</span><span class="remote-tag">Full-time</span></div>
+            <div class="job-footer"><strong class="salary-badge">$700–1,200</strong><button class="apply-btn" type="button" data-job="Moliya tahlilchisi">Apply Now</button></div>
+          </article>
+
+          <article class="job-card" data-keywords="Sotuv menejeri Sotuv Namangan" data-location="Namangan">
+            <div class="job-card-top"><div class="company-logo red">K</div><button class="bookmark" type="button" aria-label="Saqlash">♡</button></div>
+            <p class="company-name">Korzinka</p>
+            <h3>Sotuv menejeri</h3>
+            <div class="job-meta"><span>⌖ Namangan</span><span class="remote-tag">Full-time</span></div>
+            <div class="job-footer"><strong class="salary-badge">$500–900</strong><button class="apply-btn" type="button" data-job="Sotuv menejeri">Apply Now</button></div>
+          </article>
+
+          <article class="job-card" data-keywords="Ingliz tili o'qituvchisi Ta'lim Toshkent" data-location="Toshkent">
+            <div class="job-card-top"><div class="company-logo sky">E</div><button class="bookmark" type="button" aria-label="Saqlash">♡</button></div>
+            <p class="company-name">Express Education</p>
+            <h3>Ingliz tili o'qituvchisi</h3>
+            <div class="job-meta"><span>⌖ Toshkent</span><span class="remote-tag">Part-time</span></div>
+            <div class="job-footer"><strong class="salary-badge">$400–700</strong><button class="apply-btn" type="button" data-job="Ingliz tili o'qituvchisi">Ariza topshirish</button></div>
+          </article>
+        </div>
+        <p class="no-results" id="noResults" hidden>Qidiruv bo'yicha vakansiya topilmadi.</p>
+      </div>
+    </section>
+
+    <section class="cta-section reveal">
+      <div class="container cta-card">
+        <div>
+          <p class="eyebrow">Keyingi qadamni boshlang</p>
+          <h2>O'zingizga mos ishni bugun toping</h2>
+          <p>Yuzlab yetakchi kompaniyalar sizning mahoratingizni kutmoqda.</p>
+        </div>
+        <a class="cta-button" href="#jobs">Vakansiyalarni ko'rish <span>→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo footer-logo" href="#"><span class="logo-mark">T</span><span>Talento</span></a>
+        <p>O'zbekistonning yetakchi ish va vakansiyalar platformasi.</p>
+      </div>
+      <div><h3>Platforma</h3><a href="#jobs">Vakansiyalar</a><a href="#companies">Kompaniyalar</a><a href="#">Karyera maslahatlari</a></div>
+      <div><h3>Kompaniya</h3><a href="#">Biz haqimizda</a><a href="#">Aloqa</a><a href="#">Yangiliklar</a></div>
+      <div><h3>Ijtimoiy tarmoqlar</h3><div class="socials"><a href="#" aria-label="Telegram">tg</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="Facebook">f</a></div></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Talento. Barcha huquqlar himoyalangan.</span><div><a href="#">Maxfiylik siyosati</a><a href="#">Foydalanish shartlari</a></div></div>
+  </footer>
+
+  <div class="modal-backdrop" id="applyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal application-modal">
+      <button class="modal-close" type="button" aria-label="Yopish"><i data-lucide="x"></i></button>
+      <div class="modal-header">
+        <div class="modal-icon"><i data-lucide="send"></i></div>
+        <div>
+          <span>Vakansiya arizasi</span>
+          <h2 id="modalTitle">Ariza topshirish</h2>
+        </div>
+      </div>
+      <p id="modalText" class="modal-job-name">Tanlangan vakansiya</p>
+      <form id="applicationForm">
+        <label><span>Ismingiz</span><input name="name" type="text" placeholder="Masalan: Ali Valiev" required></label>
+        <label><span>Email manzilingiz</span><input name="email" type="email" placeholder="name@email.com" required></label>
+        <label><span>Telefon raqamingiz</span><input name="phone" type="tel" placeholder="+998 90 123 45 67" required></label>
+        <label><span>Qisqa ma'lumot</span><textarea name="message" rows="3" placeholder="Karyera tajribangiz haqida qisqacha..."></textarea></label>
+        <button class="btn btn-primary modal-submit" type="submit"><span>Arizani yuborish</span><i data-lucide="arrow-right"></i></button>
+      </form>
+    </div>
+  </div>
+
+  <div class="category-drill-backdrop" id="categoryDrill" role="dialog" aria-modal="true" aria-labelledby="drillTitle" hidden>
+    <div class="category-drill">
+      <button class="drill-close" type="button" aria-label="Yopish"><i data-lucide="x"></i></button>
+      <div class="drill-hero"><div class="drill-icon" id="drillIcon">⌘</div><div><span id="drillEyebrow">Mutaxassislik</span><h2 id="drillTitle">IT va Dasturlash</h2></div></div>
+      <div class="drill-jobs" id="drillJobs"></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="postJobModal" role="dialog" aria-modal="true" aria-labelledby="postJobTitle" hidden>
+    <div class="modal application-modal employer-modal">
+      <button class="modal-close post-modal-close" type="button" aria-label="Yopish"><i data-lucide="x"></i></button>
+      <div class="modal-header"><div class="modal-icon"><i data-lucide="briefcase-business"></i></div><div><span>Employer paneli</span><h2 id="postJobTitle">Yangi ish joylashtirish</h2></div></div>
+      <form id="postJobForm">
+        <label><span>Lavozim nomi</span><input name="title" type="text" placeholder="Masalan: Senior Product Designer" required></label>
+        <label><span>Kompaniya</span><input name="company" type="text" placeholder="Masalan: Talento Studio" required></label>
+        <label><span>Maosh / stavka</span><input name="salary" type="text" placeholder="Masalan: $2,000 / oy yoki $25 / soat" required></label>
+        <label><span>Vakansiya tavsifi</span><textarea name="description" rows="4" placeholder="Talablar, vazifalar va ish sharoitlari..." required></textarea></label>
+        <button class="btn btn-primary modal-submit" type="submit"><span>Vakansiyani nashr qilish</span><i data-lucide="rocket"></i></button>
+      </form>
+    </div>
+  </div>
+
+  <aside class="chat-panel" id="chatPanel" aria-label="Xabarlar" aria-hidden="true">
+    <div class="chat-header"><div class="chat-person"><span class="chat-avatar">M</span><div><strong>Malika Karimova</strong><small><i></i> HR • onlayn</small></div></div><button class="chat-close" type="button" aria-label="Chatni yopish"><i data-lucide="x"></i></button></div>
+    <div class="chat-messages" id="chatMessages"><div class="chat-message incoming">Salom! Arizangiz ko'rib chiqilmoqda. Bir nechta savollarim bor.</div><div class="chat-message outgoing">Assalomu alaykum. Ajoyib, tayyorman!</div></div>
+    <form class="chat-composer" id="chatForm"><input id="chatInput" type="text" placeholder="Xabar yozing..." aria-label="Xabar"><button type="submit" aria-label="Yuborish"><i data-lucide="send"></i></button></form>
+  </aside>
+
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
